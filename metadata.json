@@ -1,0 +1,6 @@
+{
+  "name": "Bitola Bus",
+  "description": "Free, ad-free offline Bitola bus schedule app with MK/EN toggle, favorite stops, and live Europe/Skopje departure countdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
